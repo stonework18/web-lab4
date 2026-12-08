@@ -88,6 +88,3 @@ python manage.py runserver
 Проверил корректность отображения категорий:
 
 <img width="1360" height="368" alt="{C61D68E3-0625-4184-AD6B-86AA5F599B5D}" src="https://github.com/user-attachments/assets/502dff13-6b01-4874-8576-f2450190902b" />
-
-## Контрольные вопросы:
-
